@@ -8,5 +8,26 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('MyAngularApp');
+//   buttonClicked(){
+//     console.log("Button Clicked");
+//     this.otehrFunction();
+//   }
+
+//   otehrFunction(){{
+//     console.log("Other Function Called");
+//   }
+// }
+count: number = 0;
+decrement(){
+ this.count--;
+}
+
+increment(){
+  this.count++;
+}
+
+  reset(){
+    this.count=0;
+  }
+
 }
